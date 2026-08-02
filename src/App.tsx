@@ -59,7 +59,7 @@ function App() {
             <h1>Turn any room into a chess arena.</h1>
             <p className="hero-text">
               BTChess is a mobile chess app for moments that should feel immediate.
-              Two devices. One board. A live match that starts the second Bluetooth does its job.
+              A live match that starts the second Bluetooth does its job.
             </p>
 
             <div className="hero-actions">
@@ -85,7 +85,6 @@ function App() {
                   alt="BTChess game history view showing past matches"
                   className="device-art device-screenshot-image"
                 />
-                <p className="device-caption">Connected. Waiting for the first move.</p>
               </article>
 
               <article className="device-card device-card-front">
@@ -94,7 +93,6 @@ function App() {
                   alt="BTChess local game interface showing live chess board"
                   className="device-art device-screenshot-image"
                 />
-                <p className="device-caption">BTChess keeps the board local and the tempo sharp.</p>
               </article>
             </div>
           </div>
