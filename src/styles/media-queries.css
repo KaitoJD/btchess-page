@@ -1,0 +1,155 @@
+@media (max-width: 1024px) {
+  .hero,
+  .section-grid,
+  .split-section,
+  .feature-grid,
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 34px 24px 30px;
+  }
+
+  .band {
+    min-height: auto;
+  }
+
+  .hero-copy {
+    text-align: center;
+    margin-inline: auto;
+  }
+
+  .hero-copy .hero-text {
+    margin-inline: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    max-width: none;
+  }
+
+  .hero-visual {
+    height: auto;
+    min-height: 560px;
+    align-items: flex-start;
+  }
+
+  .device-card {
+    top: 0;
+  }
+
+  .device-card-back {
+    top: 0;
+    transform: translateX(-58%) rotate(-8deg) rotateX(5deg);
+  }
+
+  .device-card-front {
+    top: 44px;
+    transform: translateX(-42%) rotate(7deg) rotateX(3deg);
+  }
+
+  .section-heading h2,
+  .quote-section blockquote {
+    max-width: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .page-shell {
+    width: min(100vw - 20px, 1180px);
+    padding-top: 12px;
+  }
+
+  .band,
+  .content-section {
+    scroll-margin-top: 12px;
+  }
+
+  .hero,
+  .band,
+  .content-section {
+    padding-inline: 18px;
+    border-radius: 28px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 14cqw, 4.8rem);
+  }
+
+  .hero-text {
+    font-size: 1rem;
+  }
+
+  .hero-visual {
+    min-height: 420px;
+  }
+
+  .device-stack {
+    min-height: 420px;
+    transform: translateY(-22px);
+  }
+
+  .device-card {
+    width: min(100%, 310px);
+  }
+
+  .device-card-back {
+    top: 14px;
+  }
+
+  .device-card-front {
+    top: 48px;
+  }
+
+  .device-card-back {
+    transform: translateX(-54%) rotate(-7deg) rotateX(5deg);
+  }
+
+  .device-card-front {
+    transform: translateX(-44%) rotate(6deg);
+  }
+
+  .feature-card h3,
+  .notes-card h3,
+  .steps-panel h3 {
+    font-size: 1.45rem;
+  }
+
+  .step-row {
+    grid-template-columns: 58px 1fr;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-inline: 6px;
+  }
+
+  .footer-contact-list {
+    gap: 8px;
+  }
+
+  .footer-contact-button {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

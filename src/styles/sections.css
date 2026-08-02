@@ -1,0 +1,153 @@
+.band,
+.content-section {
+  margin-top: 22px;
+  padding: 30px 32px;
+  border: 1px solid rgba(26, 50, 99, 0.11);
+  border-radius: 34px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  container-type: inline-size;
+  scroll-margin-top: 20px;
+}
+
+.band {
+  display: flex;
+  align-items: center;
+  min-height: calc(30vh - 32px);
+  min-height: calc(30dvh - 32px);
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.6rem, 3cqw, 2.4rem);
+  line-height: 1.2;
+}
+
+.content-section {
+  display: grid;
+  gap: 24px;
+}
+
+.section-heading h2 {
+  max-width: 15ch;
+  font-size: clamp(2.1rem, 4.5cqw, 4rem);
+  line-height: 1;
+}
+
+.feature-grid,
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.feature-card,
+.notes-card,
+.steps-panel {
+  padding: 24px;
+  background: var(--surface-strong);
+  border: 1px solid rgba(26, 50, 99, 0.12);
+  border-radius: var(--radius-lg);
+}
+
+.notes-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-eyebrow {
+  margin: 0 0 12px;
+  color: var(--secondary);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.feature-card h3,
+.notes-card h3,
+.steps-panel h3 {
+  font-size: 1.7rem;
+  line-height: 1.05;
+}
+
+.split-section {
+  grid-template-columns: 0.9fr 1.1fr;
+}
+
+.steps-panel {
+  display: grid;
+  gap: 18px;
+}
+
+.step-row {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  gap: 18px;
+  padding: 18px 0;
+  border-top: 1px solid rgba(26, 50, 99, 0.1);
+}
+
+.step-row:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.step-number {
+  color: var(--accent);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 1.05rem;
+  letter-spacing: 0.16em;
+}
+
+.quote-section {
+  padding-block: 42px;
+}
+
+.quote-section blockquote {
+  max-width: 18ch;
+  font-size: clamp(2.6rem, 6cqw, 5rem);
+  line-height: 0.92;
+}
+
+.notes-section {
+  padding-bottom: 34px;
+}
+
+.notes-card ul {
+  margin: 14px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.notes-card-accent {
+  background: linear-gradient(135deg, rgba(26, 50, 99, 0.96), rgba(39, 67, 117, 0.98));
+  color: #f8f3eb;
+}
+
+.notes-card-accent p,
+.notes-card-accent li,
+.notes-card-accent .button-inline {
+  color: rgba(248, 243, 235, 0.86);
+}
+
+.notes-card-accent .button-inline {
+  margin-top: auto;
+  background: rgba(250, 185, 91, 0.96);
+  color: #182745;
+}
+
+.notes-card-highlight {
+  background: rgba(250, 185, 91, 0.96);
+  color: #182745;
+}
+
+.notes-card-highlight p,
+.notes-card-highlight li,
+.notes-card-highlight .button-inline {
+  color: #182745;
+}
+
+.notes-card-highlight .button-inline {
+  margin-top: auto;
+  background: linear-gradient(135deg, rgba(26, 50, 99, 0.96), rgba(39, 67, 117, 0.98));
+  color: #f8f3eb;
+}

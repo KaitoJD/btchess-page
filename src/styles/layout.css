@@ -1,0 +1,57 @@
+.page-shell {
+  position: relative;
+  isolation: isolate;
+  width: min(1180px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 20px 0 32px;
+  container-type: inline-size;
+}
+
+.page-noise,
+.page-glow {
+  position: fixed;
+  inset: auto;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.page-noise {
+  inset: 0;
+  opacity: 0.08;
+  background-image: radial-gradient(circle at 50% 50%, rgba(15, 27, 51, 0.45) 0 1px, transparent 1px);
+  background-size: 8px 8px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.8), transparent 90%);
+}
+
+.page-glow {
+  width: 42vw;
+  height: 42vw;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.4;
+}
+
+.page-glow-a {
+  top: -12vw;
+  right: -10vw;
+  background: rgba(84, 119, 146, 0.36);
+}
+
+.page-glow-b {
+  top: 28vw;
+  left: -12vw;
+  background: rgba(250, 185, 91, 0.36);
+}
+
+.footer,
+.hero,
+.band,
+.content-section {
+  backdrop-filter: blur(18px);
+}
+
+.section-grid {
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  gap: 32px;
+}
