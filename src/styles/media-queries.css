@@ -35,7 +35,7 @@
 
   .hero-visual {
     height: auto;
-    min-height: 560px;
+    min-height: 440px;
     align-items: flex-start;
   }
 
@@ -86,16 +86,16 @@
   }
 
   .hero-visual {
-    min-height: 420px;
+    min-height: 360px;
   }
 
   .device-stack {
-    min-height: 420px;
-    transform: translateY(-22px);
+    min-height: 360px;
+    transform: translateY(-16px);
   }
 
   .device-card {
-    width: min(100%, 310px);
+    width: min(100%, 250px);
   }
 
   .device-card-back {
